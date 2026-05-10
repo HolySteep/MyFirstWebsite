@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Сайт Рафаила</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 24px;
+  padding: 40px;
+  max-width: 600px;
+  width: calc(100% - 32px);
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  font-size: 48px;
+  margin: 0 0 16px;
+}
+
+p {
+  font-size: 20px;
+  line-height: 1.6;
+  margin: 0 0 24px;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  background: white;
+  color: #2563eb;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+#counter {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🚀Привет,Это я Рафаил!
+Я сделал свой первый сайт/кликер</h1>
+    <p>
+      Это Мой первый сайт. Ты можешь кликать тем самым зарабатывая клики к сожалению они щас ничего не делают но дальше больше!.
+    </p><button onclick="increaseCounter()">Нажми меня</button>
+<div id="counter">Нажато: 0</div>
+
+  </div>  <script>
+    let count = 0;
+
+    function increaseCounter() {
+      count++;
+      document.getElementById('counter').textContent = `Нажато: ${count}`;
+    }
+  </script></body>
+</html>
